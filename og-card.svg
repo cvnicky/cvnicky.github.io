@@ -14,12 +14,12 @@
   <circle cx="1040" cy="120" r="240" fill="#2563EB" opacity="0.08"/>
   <circle cx="180" cy="540" r="210" fill="#FF5A36" opacity="0.08"/>
   <rect x="48" y="48" width="1104" height="534" rx="32" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
-  <rect x="96" y="106" width="380" height="38" rx="19" fill="#EFF6FF" stroke="#BFDBFE"/>
-  <text x="120" y="131" fill="#2563EB" font-family="sans-serif" font-weight="700" font-size="17" letter-spacing="1.5">VIETNAM · BROWSER GAMES · PUBLISHING</text>
+  <rect x="96" y="106" width="470" height="38" rx="19" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="120" y="131" fill="#2563EB" font-family="sans-serif" font-weight="700" font-size="17" letter-spacing="1.2">10+ SHIPPED GAMES · WEB, CH PLAY &amp; YT PLAYABLES</text>
   <text x="96" y="258" fill="#0F172A" font-family="sans-serif" font-weight="800" font-size="92" letter-spacing="-2">NICKY CV</text>
   <rect x="96" y="284" width="140" height="6" rx="3" fill="url(#accent)"/>
   <text x="96" y="346" fill="#475569" font-family="sans-serif" font-weight="500" font-size="34">Independent Game Developer &amp; Publishing Partner</text>
-  <rect x="96" y="404" width="520" height="56" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
-  <text x="122" y="439" fill="#0F172A" font-family="sans-serif" font-weight="600" font-size="22">CrazyGames · Playgama · Y8 · VK Play</text>
+  <rect x="96" y="404" width="760" height="56" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="122" y="439" fill="#0F172A" font-family="sans-serif" font-weight="600" font-size="21">Google Play · YouTube Playables · CrazyGames · Playgama · Yandex · Y8 · VK Play</text>
   <text x="96" y="528" fill="#64748B" font-family="sans-serif" font-size="22">cvnicky.github.io   •   quanvanvi2004@gmail.com   •   Telegram: @cvnicky</text>
 </svg>
