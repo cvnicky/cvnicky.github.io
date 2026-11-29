@@ -1,0 +1,16 @@
+{
+  "name": "NICKY CV — Independent Game Developer",
+  "short_name": "NICKY CV",
+  "description": "Public developer portfolio and game publishing showcase of NICKY CV (Vietnam).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

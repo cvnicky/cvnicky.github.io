@@ -1,0 +1,433 @@
+(() => {
+  const translations = {
+    en: {
+      "nav.portfolio": "Games",
+      "nav.about": "About",
+      "nav.publishing": "Publishing",
+      "nav.contact": "Contact",
+      "hero.badge": "Vietnam · Browser Games · Global Publishing",
+      "hero.titleStart": "Crafting instant-play",
+      "hero.titleAccent": "games built to scale.",
+      "hero.lead": "I’m NICKY CV — an independent game developer from Vietnam creating fast, responsive browser and action titles played worldwide on CrazyGames, Playgama, Y8, and VK Play.",
+      "hero.ctaGames": "Explore Game Catalog",
+      "hero.ctaContact": "Partner With Me",
+      "hero.stat1": "Shipped Games",
+      "hero.stat2": "Global Distribution",
+      "hero.stat3": "HTML5 / 3D Action",
+      "hero.playNow": "Play ↗",
+      "toc.portfolio": "Game Portfolio",
+      "toc.about": "About Nicky CV",
+      "toc.publishing": "Publishing",
+      "toc.contact": "Business Contact",
+      "portfolio.kicker": "01 · RELEASED CATALOG",
+      "portfolio.heading": "Featured Games",
+      "portfolio.sub": "Live titles across global browser and PC portals. Search by title, genre, or click any platform to filter.",
+      "portfolio.searchPlaceholder": "Search games, genres, or portals...",
+      "portfolio.all": "All Games",
+      "portfolio.empty": "No games match that search or filter yet.",
+      "portfolio.reset": "Show All Games",
+      "games.dragon": "High-tempo 2D anime 1v1 arena fighter with ki charging, mid-battle transformations, projectile dodges, multi-chapter bosses, and a combo training mode.",
+      "games.lacoria": "Lead elemental heroes Ignis, Elsa, and Zeus to protect the citadel of Lacoria against mythic hordes and bosses with rune crafting and endless trials.",
+      "games.smash": "Slapstick 3D physics construction-site brawler with 6 growth tiers, timed weapon-clash parries, drone hazards, and a shrinking battle-royale safe zone.",
+      "games.ironblood": "Real-time 3D dark-fantasy slasher blending fast melee combat, tactical RPG upgrades, and roguelite runs against relentless waves of foes.",
+      "games.playCrazy": "Play on CrazyGames ↗",
+      "games.playPlaygama": "Play on Playgama ↗",
+      "games.playY8": "Play on Y8 ↗",
+      "games.playVK": "View on VK Play ↗",
+      "about.kicker": "02 · CREATOR PROFILE",
+      "about.heading": "About Nicky CV",
+      "about.sub": "Focused on joyful game feel, lightweight browser builds, and reliable publisher collaboration.",
+      "about.craftTitle": "Player-First Gameplay & Instant-Play Craft",
+      "about.craftBody": "From crisp 2D anime combat to 3D physics .io arenas and tower defense progression, every title is tuned for immediate fun within the first 10 seconds—with smooth frame rates on desktop and mobile browsers alike.",
+      "about.craft1": "Fast-loading HTML5 / WebGL packages built for portal retention",
+      "about.craft2": "Responsive controls across PC mouse/keyboard, iPad, and mobile touch",
+      "about.craft3": "Deep progression systems, boss encounters, and replayable loops",
+      "about.profileTitle": "Developer Identity",
+      "about.profileSub": "Verified public details for players and international publishers.",
+      "about.nameLabel": "Developer",
+      "about.locationLabel": "Location",
+      "about.specialtyLabel": "Specialty",
+      "about.specialtyVal": "Browser & Action Games",
+      "pub.kicker": "03 · PARTNERSHIPS",
+      "pub.heading": "Publishing & Distribution",
+      "pub.sub": "Ready to collaborate with global web portals, publishers, and distribution networks on new releases and licensing.",
+      "pub.p1Title": "Web & Portal Licensing",
+      "pub.p1Body": "Flexible non-exclusive and exclusive distribution deals tailored for CrazyGames, Playgama, Y8, Poki, and regional game portals.",
+      "pub.p2Title": "Portal SDK Readiness",
+      "pub.p2Body": "Clean integration for rewarded video ads, midroll pacing, cloud saves, leaderboards, and strict QA compliance checklists.",
+      "pub.p3Title": "Post-Launch Live Support",
+      "pub.p3Body": "Rapid balance patches, seasonal updates, localization support, and direct communication with publisher teams over Telegram or Email.",
+      "contact.kicker": "04 · LET’S WORK TOGETHER",
+      "contact.heading": "Ready to publish or license our next title?",
+      "contact.desc": "Reach out directly for playable builds, licensing terms, or distribution partnerships across web and PC platforms.",
+      "contact.cta": "Send Business Inquiry ↗",
+      "contact.emailBtn": "Email",
+      "contact.tgBtn": "Message ↗",
+      "contact.copy": "Copy",
+      "footer.text": "Independent Game Developer · Vietnam"
+    },
+    vi: {
+      "nav.portfolio": "Danh sách Game",
+      "nav.about": "Giới thiệu",
+      "nav.publishing": "Phát hành",
+      "nav.contact": "Liên hệ",
+      "hero.badge": "Việt Nam · Game Trình Duyệt · Phát Hành Toàn Cầu",
+      "hero.titleStart": "Kiến tạo game chơi ngay",
+      "hero.titleAccent": "bứt phá quy mô toàn cầu.",
+      "hero.lead": "Mình là NICKY CV — nhà phát triển game độc lập tại Việt Nam, chuyên tạo các tựa game trình duyệt và hành động mượt mà trên CrazyGames, Playgama, Y8 và VK Play.",
+      "hero.ctaGames": "Khám Phá Kho Game",
+      "hero.ctaContact": "Hợp Tác Phát Hành",
+      "hero.stat1": "Game Đã Ra Mắt",
+      "hero.stat2": "Phân Phối Quốc Tế",
+      "hero.stat3": "HTML5 / Hành Động 3D",
+      "hero.playNow": "Chơi ngay ↗",
+      "toc.portfolio": "Danh mục Game",
+      "toc.about": "Về Nicky CV",
+      "toc.publishing": "Hợp tác Phát hành",
+      "toc.contact": "Liên hệ Công khai",
+      "portfolio.kicker": "01 · SẢN PHẨM ĐÃ PHÁT HÀNH",
+      "portfolio.heading": "Tựa Game Nổi Bật",
+      "portfolio.sub": "Các tựa game đang chạy trực tuyến trên cổng quốc tế. Tìm nhanh theo tên game, thể loại hoặc chọn nền tảng.",
+      "portfolio.searchPlaceholder": "Tìm tên game, thể loại hoặc cổng phát hành...",
+      "portfolio.all": "Tất cả Game",
+      "portfolio.empty": "Chưa có tựa game nào khớp với từ khóa hoặc bộ lọc này.",
+      "portfolio.reset": "Hiển thị tất cả",
+      "games.dragon": "Game đối kháng 2D phong cách anime 1v1 nhịp độ cao với cơ chế tụ ki, biến hình giữa trận, né đòn, chiến dịch đánh boss và phòng tập combo.",
+      "games.lacoria": "Chỉ huy bộ ba anh hùng nguyên tố Ignis, Elsa và Zeus bảo vệ thành trì Lacoria trước làn sóng quái vật, rèn rune và thử thách vô tận.",
+      "games.smash": "Game đấu trường .io vật lý 3D vui nhộn tại công trường với 6 cấp tiến hóa, cơ chế đỡ đòn tung tia lửa, hòm bẫy và vòng bo thu hẹp.",
+      "games.ironblood": "Game chặt chém 3D thời gian thực mang yếu tố RPG chiến thuật và roguelite trong thế giới giả tưởng u tối chống lại bầy quái vật.",
+      "games.playCrazy": "Chơi trên CrazyGames ↗",
+      "games.playPlaygama": "Chơi trên Playgama ↗",
+      "games.playY8": "Chơi trên Y8 ↗",
+      "games.playVK": "Xem trên VK Play ↗",
+      "about.kicker": "02 · HỒ SƠ NHÀ PHÁT TRIỂN",
+      "about.heading": "Về Nicky CV",
+      "about.sub": "Tập trung vào cảm giác điều khiển sướng tay, bản build web nhẹ và hợp tác bền vững với nhà phát hành.",
+      "about.craftTitle": "Gameplay Cuốn Hút & Tối Ưu Chơi Ngay",
+      "about.craftBody": "Từ đối kháng anime 2D, đấu trường vật lý .io 3D đến thủ thành chiến thuật, mỗi sản phẩm đều được tinh chỉnh để người chơi bắt nhịp ngay trong 10 giây đầu tiên trên cả máy tính lẫn di động.",
+      "about.craft1": "Gói HTML5 / WebGL tải cực nhanh, tối ưu giữ chân người chơi",
+      "about.craft2": "Điều khiển mượt mà trên PC, iPad và màn hình cảm ứng điện thoại",
+      "about.craft3": "Hệ thống nâng cấp, đánh trùm và vòng lặp chơi lại hấp dẫn",
+      "about.profileTitle": "Thông Tin Công Khai",
+      "about.profileSub": "Kênh xác minh minh bạch dành cho người chơi và đối tác phát hành quốc tế.",
+      "about.nameLabel": "Nhà phát triển",
+      "about.locationLabel": "Khu vực",
+      "about.specialtyLabel": "Chuyên môn",
+      "about.specialtyVal": "Game trình duyệt & Hành động",
+      "pub.kicker": "03 · HỢP TÁC PHÁT HÀNH",
+      "pub.heading": "Phân Phối & Đồng Phát Hành",
+      "pub.sub": "Sẵn sàng đồng hành cùng các cổng game web, nhà phát hành quốc tế và đối tác cấp phép trên toàn thế giới.",
+      "pub.p1Title": "Cấp Phép & Doanh Thu",
+      "pub.p1Body": "Linh hoạt mô hình chia sẻ doanh thu, cấp phép không độc quyền hoặc độc quyền cho CrazyGames, Playgama, Y8, Poki và nhiều cổng khu vực.",
+      "pub.p2Title": "Sẵn Sàng Chuẩn SDK",
+      "pub.p2Body": "Tích hợp gọn gàng quảng cáo thưởng, midroll hợp lý, lưu tiến trình cloud, bảng xếp hạng và đáp ứng chuẩn QA cổng game.",
+      "pub.p3Title": "Hỗ Trợ Sau Ra Mắt",
+      "pub.p3Body": "Cập nhật vá lỗi nhanh, cân bằng gameplay, hỗ trợ đa ngôn ngữ và trao đổi trực tiếp với đội ngũ publisher qua Telegram hoặc Email.",
+      "contact.kicker": "04 · KẾT NỐI TRỰC TIẾP",
+      "contact.heading": "Sẵn sàng hợp tác cho tựa game tiếp theo?",
+      "contact.desc": "Liên hệ trực tiếp để nhận bản build chơi thử, trao đổi điều khoản cấp phép hoặc hợp tác phát hành đa nền tảng.",
+      "contact.cta": "Gửi Email Hợp Tác ↗",
+      "contact.emailBtn": "Gửi Email",
+      "contact.tgBtn": "Nhắn Telegram ↗",
+      "contact.copy": "Sao chép",
+      "footer.text": "Nhà phát triển game độc lập · Việt Nam"
+    }
+  };
+
+  const featuredGames = [
+    {
+      title: "Dragon Fighters: Arena",
+      subtitleEn: "2D Anime Fighting RPG · CrazyGames",
+      subtitleVi: "Đối Kháng Anime 2D · CrazyGames",
+      img: "./assets/images/dragon-fighters.jpg",
+      url: "https://www.crazygames.com/game/dragon-fighters-arena"
+    },
+    {
+      title: "Lacoria: Castle Defense",
+      subtitleEn: "3D Tower Defense · Playgama & Y8",
+      subtitleVi: "Thủ Thành 3D · Playgama & Y8",
+      img: "./assets/images/lacoria-castle.jpg",
+      url: "https://playgama.com/game/lacoria-castle-defense"
+    },
+    {
+      title: "SmashSite.io",
+      subtitleEn: "Multiplayer 3D Physics .io · Playgama",
+      subtitleVi: "Đấu Trường Vật Lý .io · Playgama",
+      img: "./assets/images/smashsite-io.jpg",
+      url: "https://playgama.com/game/smashsite-io"
+    },
+    {
+      title: "Ironblood",
+      subtitleEn: "3D Action Slasher RPG · VK Play",
+      subtitleVi: "Hành Động Chặt Chém 3D · VK Play",
+      img: "./assets/images/ironblood.jpg",
+      url: "https://vkplay.ru/play/game/ironblood-50239"
+    }
+  ];
+
+  let currentLang = "en";
+  let activeFilter = "all";
+  let activeStage = 0;
+  let stageTimer = null;
+  let toastTimer = null;
+
+  const header = document.getElementById("site-header");
+  const progressBar = document.getElementById("scroll-progress");
+  const menuToggle = document.getElementById("menu-toggle");
+  const mobileDrawer = document.getElementById("mobile-drawer");
+
+  const stageImage = document.getElementById("stage-image");
+  const stageTitle = document.getElementById("stage-title");
+  const stageSubtitle = document.getElementById("stage-subtitle");
+  const stageLink = document.getElementById("stage-link");
+  const stageThumbs = Array.from(document.querySelectorAll(".stage-thumb"));
+
+  const searchInput = document.getElementById("game-search");
+  const filterTabs = Array.from(document.querySelectorAll(".filter-tab"));
+  const gameCards = Array.from(document.querySelectorAll(".game-card"));
+  const emptyState = document.getElementById("portfolio-empty");
+  const resetFiltersBtn = document.getElementById("reset-filters");
+  const langButtons = Array.from(document.querySelectorAll(".lang-btn"));
+  const copyButtons = Array.from(document.querySelectorAll(".copy-btn"));
+  const toastEl = document.getElementById("toast");
+
+  function showToast(text) {
+    if (!toastEl) return;
+    toastEl.textContent = text;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2200);
+  }
+
+  function renderStage(index) {
+    const item = featuredGames[index];
+    if (!item || !stageImage) return;
+    activeStage = index;
+
+    stageImage.style.opacity = "0.72";
+    requestAnimationFrame(() => {
+      stageImage.src = item.img;
+      stageImage.alt = `${item.title} key art`;
+      if (stageTitle) stageTitle.textContent = item.title;
+      if (stageSubtitle) {
+        stageSubtitle.textContent = currentLang === "vi" ? item.subtitleVi : item.subtitleEn;
+      }
+      if (stageLink) stageLink.href = item.url;
+      stageImage.style.opacity = "1";
+    });
+
+    stageThumbs.forEach((thumb, idx) => {
+      const isMatch = idx === index;
+      thumb.classList.toggle("active", isMatch);
+      thumb.setAttribute("aria-selected", String(isMatch));
+    });
+  }
+
+  function startStageAutoplay() {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    clearInterval(stageTimer);
+    stageTimer = setInterval(() => {
+      renderStage((activeStage + 1) % featuredGames.length);
+    }, 5200);
+  }
+
+  stageThumbs.forEach((thumb, idx) => {
+    thumb.addEventListener("click", () => {
+      renderStage(idx);
+      startStageAutoplay();
+    });
+  });
+
+  function applyLanguage(lang) {
+    const dict = translations[lang] || translations.en;
+    currentLang = lang;
+    document.documentElement.lang = lang;
+
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const key = el.getAttribute("data-i18n");
+      if (dict[key]) el.textContent = dict[key];
+    });
+
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-placeholder");
+      if (dict[key]) el.setAttribute("placeholder", dict[key]);
+    });
+
+    langButtons.forEach((btn) => {
+      const active = btn.getAttribute("data-lang") === lang;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-pressed", String(active));
+    });
+
+    renderStage(activeStage);
+  }
+
+  function filterGames() {
+    const query = (searchInput ? searchInput.value : "").trim().toLowerCase();
+    let visible = 0;
+
+    gameCards.forEach((card) => {
+      const platforms = (card.getAttribute("data-platforms") || "").split(/\s+/);
+      const haystack = (
+        (card.getAttribute("data-search") || "") +
+        " " +
+        card.textContent
+      ).toLowerCase();
+
+      const okPlatform = activeFilter === "all" || platforms.includes(activeFilter);
+      const okQuery = !query || haystack.includes(query);
+      const show = okPlatform && okQuery;
+
+      card.classList.toggle("hidden", !show);
+      if (show) visible += 1;
+    });
+
+    if (emptyState) {
+      emptyState.classList.toggle("visible", visible === 0);
+    }
+  }
+
+  filterTabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      activeFilter = tab.getAttribute("data-filter") || "all";
+      filterTabs.forEach((t) => t.classList.toggle("active", t === tab));
+      filterGames();
+    });
+  });
+
+  if (searchInput) searchInput.addEventListener("input", filterGames);
+
+  if (resetFiltersBtn) {
+    resetFiltersBtn.addEventListener("click", () => {
+      activeFilter = "all";
+      if (searchInput) searchInput.value = "";
+      filterTabs.forEach((t) =>
+        t.classList.toggle("active", t.getAttribute("data-filter") === "all")
+      );
+      filterGames();
+    });
+  }
+
+  langButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      applyLanguage(btn.getAttribute("data-lang") || "en");
+    });
+  });
+
+  copyButtons.forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const value = btn.getAttribute("data-copy");
+      if (!value) return;
+      try {
+        await navigator.clipboard.writeText(value);
+        showToast(currentLang === "vi" ? `Đã sao chép: ${value}` : `Copied: ${value}`);
+      } catch {
+        showToast(value);
+      }
+    });
+  });
+
+  // Mobile & iPad Drawer
+  if (menuToggle && mobileDrawer) {
+    menuToggle.addEventListener("click", () => {
+      const isOpen = mobileDrawer.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      mobileDrawer.setAttribute("aria-hidden", String(!isOpen));
+    });
+
+    mobileDrawer.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileDrawer.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        mobileDrawer.setAttribute("aria-hidden", "true");
+      });
+    });
+  }
+
+  // Lightweight GPU scroll progress + sticky navbar state (rAF throttled)
+  let scrollTicking = false;
+  function onScroll() {
+    if (scrollTicking) return;
+    scrollTicking = true;
+    requestAnimationFrame(() => {
+      const y = window.scrollY || window.pageYOffset;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      if (header) header.classList.toggle("scrolled", y > 24);
+      if (progressBar && docHeight > 0) {
+        progressBar.style.transform = `scaleX(${Math.min(1, Math.max(0, y / docHeight))})`;
+      }
+      scrollTicking = false;
+    });
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  // Lightweight IntersectionObserver Scroll Reveal
+  const revealEls = Array.from(document.querySelectorAll(".reveal"));
+  if ("IntersectionObserver" in window && revealEls.length > 0) {
+    const revealObs = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
+    );
+    revealEls.forEach((el) => revealObs.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add("is-visible"));
+  }
+
+  // Desktop-only lightweight pointer spotlight on game cards
+  if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    const grid = document.getElementById("games-grid");
+    if (grid) {
+      let moveQueued = false;
+      let lastEvent = null;
+      grid.addEventListener("mousemove", (e) => {
+        lastEvent = e;
+        if (moveQueued) return;
+        moveQueued = true;
+        requestAnimationFrame(() => {
+          if (lastEvent) {
+            gameCards.forEach((card) => {
+              const rect = card.getBoundingClientRect();
+              card.style.setProperty("--mx", `${lastEvent.clientX - rect.left}px`);
+              card.style.setProperty("--my", `${lastEvent.clientY - rect.top}px`);
+            });
+          }
+          moveQueued = false;
+        });
+      }, { passive: true });
+    }
+  }
+
+  // Active section highlight in nav
+  const navLinks = Array.from(document.querySelectorAll(".nav-links a"));
+  const sections = navLinks
+    .map((a) => {
+      const href = a.getAttribute("href");
+      return href && href.startsWith("#") ? document.querySelector(href) : null;
+    })
+    .filter(Boolean);
+
+  if ("IntersectionObserver" in window && sections.length > 0) {
+    const navObs = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = `#${entry.target.id}`;
+            navLinks.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === id));
+          }
+        });
+      },
+      { rootMargin: "-35% 0px -55% 0px" }
+    );
+    sections.forEach((sec) => navObs.observe(sec));
+  }
+
+  startStageAutoplay();
+})();
