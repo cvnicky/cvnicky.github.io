@@ -4,450 +4,543 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Dragon Fighters: Arena | NICKY CV</title>
-  <meta name="description" content="Official Privacy Policy for Dragon Fighters: Arena (com.nickycv.dragonfighters) published by NICKY CV." />
-  <meta name="theme-color" content="#f8fafc" />
+  <meta name="description" content="Official Privacy Policy for Dragon Fighters: Arena (com.nickycv.dragonfighters) by NICKY CV." />
+  <meta name="theme-color" content="#ffffff" />
   <link rel="icon" href="https://cvnicky.github.io/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --surface-soft: #f1f5f9;
-      --ink: #0f172a;
-      --ink-muted: #475569;
-      --ink-subtle: #64748b;
-      --border: #e2e8f0;
-      --primary: #2563eb;
-      --primary-soft: #eff6ff;
-      --coral: #ff5a36;
-      --coral-soft: #fff1ed;
-      --emerald: #10b981;
-      --emerald-soft: #ecfdf5;
-      --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.05);
-      --shadow-md: 0 18px 40px -12px rgba(15, 23, 42, 0.09), 0 4px 12px -4px rgba(15, 23, 42, 0.04);
-      --radius-md: 18px;
-      --radius-lg: 24px;
+      --bg: #ffffff;
+      --bg-subtle: #f9fafb;
+      --ink: #111827;
+      --ink-secondary: #374151;
+      --ink-muted: #6b7280;
+      --border: #e5e7eb;
+      --border-strong: #d1d5db;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --max-w: 1040px;
     }
 
     *, *::before, *::after { box-sizing: border-box; }
 
-    body {
-      margin: 0;
-      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg);
-      background-image:
-        radial-gradient(circle at 12% 8%, rgba(37, 99, 235, 0.08), transparent 36%),
-        radial-gradient(circle at 88% 12%, rgba(255, 90, 54, 0.08), transparent 34%);
-      color: var(--ink);
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
     }
 
-    a { color: var(--primary); text-decoration: none; }
+    body {
+      margin: 0;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 15px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
     a:hover { text-decoration: underline; }
 
-    /* Top Navigation */
-    .topbar {
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: var(--ink);
+    }
+
+    /* Top Header */
+    .site-header {
       position: sticky;
       top: 0;
-      z-index: 50;
-      background: rgba(248, 250, 252, 0.85);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
 
-    .topbar-inner {
-      max-width: 920px;
+    .header-inner {
+      max-width: var(--max-w);
       margin: 0 auto;
-      padding: 14px 20px;
+      padding: 0 24px;
+      height: 60px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      flex-wrap: wrap;
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      font-family: "Bricolage Grotesque", sans-serif;
-      font-weight: 800;
-      font-size: 16px;
+      font-weight: 700;
+      font-size: 15px;
       color: var(--ink);
-      letter-spacing: -0.02em;
+      letter-spacing: -0.01em;
     }
     .brand:hover { text-decoration: none; }
 
-    .brand-dot {
-      width: 28px;
-      height: 28px;
-      border-radius: 9px;
-      background: linear-gradient(135deg, var(--primary), var(--coral));
-      display: grid;
-      place-items: center;
-      color: #fff;
-      font-size: 13px;
-      font-weight: 800;
-      box-shadow: 0 6px 14px rgba(37, 99, 235, 0.25);
-    }
-
-    .nav-pills {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--surface);
-      padding: 4px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .nav-pill {
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--ink-muted);
-      transition: all 0.2s ease;
-    }
-    .nav-pill:hover { color: var(--ink); text-decoration: none; }
-    .nav-pill.active {
+    .brand-mark {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
       background: var(--ink);
       color: #ffffff;
-    }
-
-    /* Main Layout */
-    main {
-      flex: 1;
-      max-width: 920px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 36px 20px 64px;
-    }
-
-    .hero-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 34px 36px;
-      box-shadow: var(--shadow-md);
-      margin-bottom: 24px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-card::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 4px;
-      background: linear-gradient(90deg, var(--primary), var(--coral));
-    }
-
-    .badge-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 14px;
-    }
-
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 5px 12px;
-      border-radius: 999px;
       font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.01em;
+      display: grid;
+      place-items: center;
     }
-    .pill-blue { background: var(--primary-soft); color: var(--primary); }
-    .pill-coral { background: var(--coral-soft); color: var(--coral); }
-    .pill-slate { background: var(--surface-soft); color: var(--ink-muted); }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .header-nav a {
+      color: var(--ink-muted);
+      padding: 18px 0;
+      border-bottom: 2px solid transparent;
+    }
+    .header-nav a:hover {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .header-nav a.active {
+      color: var(--ink);
+      font-weight: 600;
+      border-bottom-color: var(--ink);
+    }
+
+    /* Document Hero */
+    .doc-hero {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-subtle);
+    }
+
+    .doc-hero-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 44px 24px 36px;
+    }
+
+    .breadcrumb {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .breadcrumb a { color: var(--ink-muted); }
+    .breadcrumb a:hover { color: var(--ink); }
 
     h1 {
-      font-family: "Bricolage Grotesque", sans-serif;
-      font-size: clamp(26px, 4vw, 36px);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.15;
       margin: 0 0 12px;
+      font-size: clamp(28px, 4vw, 36px);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
       color: var(--ink);
     }
 
-    .lead {
-      margin: 0;
-      font-size: 15.5px;
+    .doc-summary {
+      margin: 0 0 24px;
+      max-width: 68ch;
+      color: var(--ink-secondary);
+      font-size: 16px;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+    }
+
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .meta-label {
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
       color: var(--ink-muted);
     }
 
-    code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 12.5px;
-      background: var(--surface-soft);
+    .meta-value {
+      font-weight: 500;
       color: var(--ink);
-      padding: 2px 7px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
     }
 
-    /* Section Cards */
-    .section-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 26px 30px;
-      box-shadow: var(--shadow-sm);
-      margin-bottom: 18px;
-    }
-
-    .section-header {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 14px;
-    }
-
-    .section-num {
-      width: 30px;
-      height: 30px;
-      border-radius: 10px;
-      background: var(--primary-soft);
-      color: var(--primary);
-      font-family: "Bricolage Grotesque", sans-serif;
-      font-weight: 800;
-      font-size: 14px;
+    /* Two-column Documentation Layout */
+    .doc-layout {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 40px 24px 72px;
       display: grid;
-      place-items: center;
-      flex-shrink: 0;
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 48px;
+      align-items: start;
+    }
+
+    .toc {
+      position: sticky;
+      top: 84px;
+      font-size: 13.5px;
+    }
+
+    .toc-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin: 0 0 12px;
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-left: 1px solid var(--border);
+    }
+
+    .toc-list li {
+      margin: 0;
+    }
+
+    .toc-list a {
+      display: block;
+      padding: 6px 0 6px 14px;
+      color: var(--ink-muted);
+      border-left: 2px solid transparent;
+      margin-left: -1px;
+      line-height: 1.4;
+    }
+    .toc-list a:hover {
+      color: var(--ink);
+      border-left-color: var(--border-strong);
+      text-decoration: none;
+    }
+
+    /* Article Content */
+    .doc-content {
+      max-width: 72ch;
+    }
+
+    .doc-section {
+      padding-bottom: 32px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+    .doc-section:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
     }
 
     h2 {
-      font-family: "Bricolage Grotesque", sans-serif;
+      margin: 0 0 14px;
       font-size: 20px;
       font-weight: 700;
-      letter-spacing: -0.02em;
-      margin: 0;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 15.5px;
+      font-weight: 600;
       color: var(--ink);
     }
 
     p {
-      margin: 0 0 12px;
-      font-size: 15px;
-      color: var(--ink-muted);
+      margin: 0 0 14px;
+      color: var(--ink-secondary);
     }
     p:last-child { margin-bottom: 0; }
 
-    ul {
-      margin: 0;
-      padding: 0;
-      list-style: none;
-      display: grid;
-      gap: 12px;
+    ul.clean-list {
+      margin: 0 0 14px;
+      padding-left: 20px;
+      color: var(--ink-secondary);
+    }
+    ul.clean-list li {
+      margin-bottom: 8px;
+    }
+    ul.clean-list li strong { color: var(--ink); }
+
+    /* Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 16px 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
     }
 
-    li {
-      position: relative;
-      padding: 12px 14px 12px 38px;
-      background: var(--bg);
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      text-align: left;
+    }
+
+    th {
+      background: var(--bg-subtle);
+      color: var(--ink);
+      font-weight: 600;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      color: var(--ink-secondary);
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    /* Callout */
+    .callout {
+      background: var(--bg-subtle);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      font-size: 14.5px;
+      border-left: 3px solid var(--accent);
+      border-radius: 6px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+    .callout strong { color: var(--ink); }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      background: var(--bg-subtle);
+      padding: 24px;
+      font-size: 13px;
       color: var(--ink-muted);
     }
 
-    li::before {
-      content: "";
-      position: absolute;
-      left: 15px;
-      top: 19px;
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--primary);
-    }
-
-    li strong { color: var(--ink); }
-
-    .cta-box {
+    .footer-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
       display: flex;
-      align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-      margin-top: 14px;
-      padding: 16px 18px;
-      background: var(--coral-soft);
-      border: 1px solid rgba(255, 90, 54, 0.25);
-      border-radius: 14px;
-    }
-
-    .cta-btn {
-      display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 10px 18px;
-      border-radius: 999px;
-      background: var(--coral);
-      color: #ffffff;
-      font-size: 13.5px;
-      font-weight: 700;
-      box-shadow: 0 8px 18px rgba(255, 90, 54, 0.24);
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-    }
-    .cta-btn:hover {
-      text-decoration: none;
-      transform: translateY(-1px);
-      box-shadow: 0 10px 22px rgba(255, 90, 54, 0.32);
-    }
-
-    .contact-grid {
-      display: flex;
       flex-wrap: wrap;
       gap: 12px;
-      margin-top: 12px;
     }
 
-    .contact-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 16px;
-      border-radius: 12px;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--ink);
-      font-size: 14px;
-      font-weight: 600;
-      transition: border-color 0.2s ease, background 0.2s ease;
-    }
-    .contact-chip:hover {
-      border-color: var(--primary);
-      background: var(--primary-soft);
-      text-decoration: none;
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      background: var(--surface);
-      padding: 20px;
-      text-align: center;
-      font-size: 13px;
-      color: var(--ink-subtle);
-    }
-
-    @media (max-width: 640px) {
-      .hero-card, .section-card { padding: 22px 18px; }
-      main { padding: 22px 14px 48px; }
+    @media (max-width: 820px) {
+      .doc-layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding-top: 28px;
+      }
+      .toc {
+        position: static;
+        padding-bottom: 20px;
+        border-bottom: 1px solid var(--border);
+      }
     }
   </style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
+  <header class="site-header">
+    <div class="header-inner">
       <a class="brand" href="https://cvnicky.github.io/">
-        <span class="brand-dot">N</span>
+        <span class="brand-mark">N</span>
         <span>NICKY CV</span>
       </a>
-      <nav class="nav-pills" aria-label="Legal navigation">
-        <a class="nav-pill active" href="./privacy.html">Privacy Policy</a>
-        <a class="nav-pill" href="./delete-account.html">Delete Account</a>
+      <nav class="header-nav" aria-label="Legal navigation">
+        <a class="active" href="./privacy.html">Privacy Policy</a>
+        <a href="./delete-account.html">Delete Account</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero-card">
-      <div class="badge-row">
-        <span class="pill pill-blue">Dragon Fighters: Arena</span>
-        <span class="pill pill-coral">Effective: December 1, 2026</span>
-        <span class="pill pill-slate"><code>com.nickycv.dragonfighters</code></span>
+  <section class="doc-hero">
+    <div class="doc-hero-inner">
+      <div class="breadcrumb">
+        <a href="https://cvnicky.github.io/">NICKY CV</a>
+        <span>/</span>
+        <span>Dragon Fighters: Arena</span>
+        <span>/</span>
+        <span>Privacy Policy</span>
       </div>
       <h1>Privacy Policy</h1>
-      <p class="lead">
-        This Privacy Policy explains how <strong>Dragon Fighters: Arena</strong> ("we", "our", or "the Game"), published by <strong>NICKY CV</strong>, collects, uses, stores, and deletes user data on the Android application distributed via Google Play.
+      <p class="doc-summary">
+        This Privacy Policy describes how <strong>NICKY CV</strong> ("we", "our", or "Developer") collects, uses, stores, and deletes information when you play <strong>Dragon Fighters: Arena</strong> on Android (distributed via Google Play).
       </p>
-    </section>
-
-    <section class="section-card">
-      <div class="section-header">
-        <span class="section-num">1</span>
-        <h2>Data We Collect</h2>
-      </div>
-      <ul>
-        <li><strong>Account Identifiers:</strong> An anonymous player UUID created automatically on launch, and (only if you choose to link an account) your Google Sign-In identity (subject ID and email) managed through Supabase Auth.</li>
-        <li><strong>Game Progress &amp; Inventory:</strong> Campaign progress, unlocked fighters, currency balances, settings, and in-app purchase entitlements synchronized via Supabase cloud saves.</li>
-        <li><strong>Purchase Records:</strong> Google Play transaction IDs, product SKUs, store environment, and purchase status processed through RevenueCat and Google Play Billing for server-authoritative item delivery and refund reconciliation.</li>
-        <li><strong>Advertising &amp; Consent Signals:</strong> Advertising ID, IP-derived coarse region, consent preferences managed via Google User Messaging Platform (UMP), and ad interaction/impression telemetry collected by Google AdMob.</li>
-        <li><strong>Diagnostics &amp; Security Telemetry:</strong> Crash logs via Firebase Crashlytics, aggregate gameplay analytics via Firebase Analytics, and device/app integrity tokens via Google Play Integrity API to prevent fraud.</li>
-      </ul>
-    </section>
-
-    <section class="section-card">
-      <div class="section-header">
-        <span class="section-num">2</span>
-        <h2>How We Use Data</h2>
-      </div>
-      <ul>
-        <li>Deliver gameplay saves seamlessly across sessions and linked devices.</li>
-        <li>Verify and fulfill in-app purchases and handle refunds accurately.</li>
-        <li>Serve rewarded and interstitial advertisements in accordance with your UMP privacy choices.</li>
-        <li>Maintain service stability, fix crashes, and protect competitive fairness and payment integrity.</li>
-      </ul>
-    </section>
-
-    <section class="section-card">
-      <div class="section-header">
-        <span class="section-num">3</span>
-        <h2>Advertising Privacy Choices</h2>
-      </div>
-      <p>
-        Where required by law (EEA, UK, Switzerland, and applicable US states), you can review or withdraw ad consent at any time inside the game via <strong>Settings &rarr; Ad Privacy Options</strong>.
-      </p>
-    </section>
-
-    <section class="section-card">
-      <div class="section-header">
-        <span class="section-num">4</span>
-        <h2>Account &amp; Data Deletion</h2>
-      </div>
-      <p>
-        You can permanently delete your account and associated cloud data directly inside the game via <strong>Settings &rarr; Delete Account</strong>, or online through our self-service portal. Deleting your account permanently removes your Supabase Auth identity, cloud saves, purchase ledger associations, and virtual wallet balances.
-      </p>
-      <div class="cta-box">
-        <div>
-          <strong style="color: var(--ink); display: block; font-size: 14.5px;">Need to delete your cloud data right now?</strong>
-          <span style="font-size: 13.5px; color: var(--ink-muted);">Use our web portal if you already uninstalled the app.</span>
+      <div class="meta-strip">
+        <div class="meta-item">
+          <span class="meta-label">Application</span>
+          <span class="meta-value">Dragon Fighters: Arena</span>
         </div>
-        <a class="cta-btn" href="./delete-account.html">Open Account Deletion Portal &rarr;</a>
+        <div class="meta-item">
+          <span class="meta-label">Package ID</span>
+          <span class="meta-value"><code>com.nickycv.dragonfighters</code></span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Effective Date</span>
+          <span class="meta-value">December 1, 2026</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Contact</span>
+          <span class="meta-value"><a href="mailto:cvnicky369@gmail.com">cvnicky369@gmail.com</a></span>
+        </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section-card">
-      <div class="section-header">
-        <span class="section-num">5</span>
-        <h2>Contact</h2>
-      </div>
-      <p>For privacy inquiries, data requests, or player support, please reach out to us:</p>
-      <div class="contact-grid">
-        <a class="contact-chip" href="mailto:quanvanvi2004@gmail.com">quanvanvi2004@gmail.com</a>
-        <a class="contact-chip" href="mailto:support@dragonfighters.app">support@dragonfighters.app</a>
-      </div>
-    </section>
+  <main class="doc-layout">
+    <aside class="toc" aria-label="Table of contents">
+      <div class="toc-title">On this page</div>
+      <ul class="toc-list">
+        <li><a href="#data-collected">1. Data We Collect</a></li>
+        <li><a href="#how-we-use">2. How We Use Data</a></li>
+        <li><a href="#third-party">3. Third-Party Services</a></li>
+        <li><a href="#ads-consent">4. Advertising &amp; Consent</a></li>
+        <li><a href="#children">5. Children's Privacy</a></li>
+        <li><a href="#deletion">6. Account &amp; Data Deletion</a></li>
+        <li><a href="#contact">7. Contact Us</a></li>
+      </ul>
+    </aside>
+
+    <article class="doc-content">
+      <section id="data-collected" class="doc-section">
+        <h2>1. Data We Collect</h2>
+        <p>Depending on how you play and whether you link a Google account, the Game processes the following categories of data:</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Data Elements</th>
+                <th>Primary Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Account Identifiers</strong></td>
+                <td>Anonymous player UUID (created automatically on launch); Google Sign-In subject ID &amp; email (only if you choose to link your account).</td>
+                <td>Authentication and cross-device cloud save synchronization.</td>
+              </tr>
+              <tr>
+                <td><strong>App Activity &amp; Saves</strong></td>
+                <td>Campaign progress, unlocked fighters, virtual currency balances, settings, and gameplay telemetry.</td>
+                <td>Core gameplay functionality and analytics.</td>
+              </tr>
+              <tr>
+                <td><strong>Purchase History</strong></td>
+                <td>Google Play transaction IDs, product SKUs, store environment, and entitlement status.</td>
+                <td>In-app purchase fulfillment and refund reconciliation.</td>
+              </tr>
+              <tr>
+                <td><strong>Device &amp; Ad Identifiers</strong></td>
+                <td>Advertising ID, coarse IP-derived region, UMP consent signals, and ad interaction telemetry.</td>
+                <td>Serving advertisements and respecting regional privacy choices.</td>
+              </tr>
+              <tr>
+                <td><strong>Diagnostics &amp; Security</strong></td>
+                <td>Crash logs, stack traces, performance metrics, and Play Integrity verification tokens.</td>
+                <td>Bug fixing, stability monitoring, and anti-fraud protection.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="how-we-use" class="doc-section">
+        <h2>2. How We Use Data</h2>
+        <ul class="clean-list">
+          <li><strong>Cloud Saves &amp; Progression:</strong> Synchronize your unlocked heroes, campaign stages, and inventory across sessions and linked devices.</li>
+          <li><strong>Payment Verification:</strong> Validate in-app purchases on the server, grant entitlements reliably, and handle Google Play refunds accurately.</li>
+          <li><strong>Advertising Delivery:</strong> Display rewarded and interstitial ads in compliance with your consent settings.</li>
+          <li><strong>Security &amp; Stability:</strong> Detect crashes, balance gameplay performance, and prevent unauthorized tampering or fraudulent transactions.</li>
+        </ul>
+      </section>
+
+      <section id="third-party" class="doc-section">
+        <h2>3. Third-Party Services &amp; SDKs</h2>
+        <p>All user data transmitted by the Game is encrypted in transit using HTTPS/TLS. We integrate the following trusted third-party providers:</p>
+        <ul class="clean-list">
+          <li><strong>Supabase:</strong> Authentication (anonymous &amp; Google OAuth) and encrypted cloud save storage.</li>
+          <li><strong>Google Play Billing &amp; RevenueCat:</strong> In-app purchase processing and entitlement management.</li>
+          <li><strong>Google AdMob &amp; User Messaging Platform (UMP):</strong> Ad serving and regional privacy consent management.</li>
+          <li><strong>Firebase Analytics &amp; Firebase Crashlytics:</strong> Aggregate gameplay metrics and crash reporting.</li>
+          <li><strong>Google Play Integrity API:</strong> Device and app binary integrity verification.</li>
+        </ul>
+      </section>
+
+      <section id="ads-consent" class="doc-section">
+        <h2>4. Advertising &amp; Privacy Choices</h2>
+        <p>
+          Where required by applicable law (including the EEA, UK, Switzerland, and relevant US states), you can review, update, or withdraw your advertising consent at any time inside the Game via <strong>Settings &rarr; Ad Privacy Options</strong>.
+        </p>
+      </section>
+
+      <section id="children" class="doc-section">
+        <h2>5. Children's Privacy</h2>
+        <p>
+          <strong>Dragon Fighters: Arena</strong> is intended for players aged <strong>13 and older</strong>. We do not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction). If you believe a child has provided personal data through a linked account, please contact us so we can promptly delete it.
+        </p>
+      </section>
+
+      <section id="deletion" class="doc-section">
+        <h2>6. Account &amp; Data Deletion</h2>
+        <p>
+          You may permanently delete your account and associated cloud data at any time directly inside the Game (<strong>Settings &rarr; Delete Account</strong>) or online via our web portal.
+        </p>
+        <div class="callout">
+          <strong>Self-Service Deletion Portal:</strong> <a href="./delete-account.html">https://cvnicky.github.io/dragon-fighters-arena/delete-account.html</a>
+        </div>
+      </section>
+
+      <section id="contact" class="doc-section">
+        <h2>7. Contact Us</h2>
+        <p>
+          If you have any questions regarding this Privacy Policy or wish to submit a data privacy request, please contact the developer:
+        </p>
+        <p>
+          <strong>Developer:</strong> NICKY CV<br />
+          <strong>Email:</strong> <a href="mailto:cvnicky369@gmail.com">cvnicky369@gmail.com</a>
+        </p>
+      </section>
+    </article>
   </main>
 
-  <footer>
-    &copy; 2026 <a href="https://cvnicky.github.io/">NICKY CV</a> &mdash; Independent Game Developer &middot; Dragon Fighters: Arena
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 NICKY CV. All rights reserved.</span>
+      <span>Dragon Fighters: Arena (<code>com.nickycv.dragonfighters</code>)</span>
+    </div>
   </footer>
 </body>
 </html>
